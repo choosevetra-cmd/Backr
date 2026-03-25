@@ -1,0 +1,21 @@
+:root {
+  --color-gold: #f5c518;
+  --color-gold-dark: #d4a017;
+  --color-blue-deep: #0d1b4b;
+  --color-blue-mid: #1a2f7a;
+  --color-white: #ffffff;
+  --color-gray-100: #f5f5f5;
+  --color-gray-600: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-blue-deep);
+}
